@@ -1,0 +1,7 @@
+So far I’ve been relearning python. My project is probably gonna be the network vulnerability scanner thingy since it’s like my main idea so far. I have a book my dad got me a while ago. I've just been going through it on some text editor I downloaded a while ago. My next plan is to start reading into how I’m gonna have it actually scan a network. There’s like a way to do that with python. I remember reading something about some py package that’ll do something like scanning. The other stuff like testing and whatnot, I’m not sure if that’s its own package I’ll probably have to code that stuff myself (Not that I’m complaining I enjoy programming).
+
+But yea or now I’m reteaching myself python. I have 2 books I plan on going through to re-understand the basics. It's my old Python for Dummies book and then I have this smaller “Python tricks” book that shows me cool, efficient ways to code things in python. I’m probably going to start using visual studio code next because that’s where I wanna build it. I would stick to simple plain old text editors like the Sublime one I use but I need something like Visual Studio Code for this project.
+
+	Not sure if I’ll stick with this project though. I’ve been talking to Trevor about maybe teaming up with him and he could either help me with this idea or I’ll help him with his. Either way, it’ll need to have some python code written so I am still making progress. 
+
+Realistically, I’ll stick with this project 
